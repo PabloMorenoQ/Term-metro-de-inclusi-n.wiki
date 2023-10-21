@@ -1,1 +1,1 @@
-Welcome to the Term-metro-de-inclusi-n wiki!
+Toda la información relacionada al proyecto termómetro de inclusión
