@@ -7,6 +7,7 @@
 # **Meeting Control Sprint 3**
 [MeetingControl.xlsx](https://github.com/PabloMorenoEAFIT/Term-metro-de-inclusi-n/files/13257714/MeetingControl.xlsx)
 
-![image](https://github.com/PabloMorenoEAFIT/Term-metro-de-inclusi-n/assets/140989555/30b06871-a8a3-48d4-b916-3c5e24225f36)
+![image](https://github.com/PabloMorenoEAFIT/Term-metro-de-inclusi-n/assets/140989555/a9d5c33c-f8fd-4bb3-bcb7-14546a45abbd)
+
 
 
